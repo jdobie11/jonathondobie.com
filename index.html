@@ -2,1052 +2,451 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Dobie Insights & Solutions - Transforming complex data into strategies that drive measurable results. 6+ years delivering $14M+ in savings through analytics, product development, and change management.">
-    <meta name="keywords" content="data analytics, strategy consulting, product development, change management, business intelligence">
-    <meta name="author" content="Jonathon Dobie">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
 
-    <!-- Open Graph / Social Media -->
+    <title>Business Analytics Consultant for Operations | Dobie Insights</title>
+    <meta name="description" content="Business analytics consulting with a focus on operations. Jonathon Dobie helps retail, e-commerce, utility and manufacturing companies use data to cut costs.">
+    <link rel="canonical" href="https://www.dobieinsights.com/">
+
+    <!-- Link previews (LinkedIn, Slack, iMessage) -->
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://dobieinsights.com">
-    <meta property="og:title" content="Dobie Insights & Solutions - From Insights to Impact">
-    <meta property="og:description" content="Strategic consulting that bridges analytics, product development, and organizational change.">
-    <meta property="og:image" content="https://dobieinsights.com/images/social-preview.jpg">
-    
-    <!-- Favicon -->
+    <meta property="og:site_name" content="Dobie Insights &amp; Solutions">
+    <meta property="og:url" content="https://www.dobieinsights.com/">
+    <meta property="og:title" content="Business Analytics Consultant for Operations | Dobie Insights">
+    <meta property="og:description" content="Turn your financial and operational data into lower costs and better decisions.">
+    <meta property="og:image" content="https://www.dobieinsights.com/images/social-preview.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+
     <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png">
     <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
 
-    <title>Dobie Insights & Solutions - Strategy & Analytics Consulting</title>
+    <!-- Tells search engines who the business and the person are -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://www.dobieinsights.com/#website",
+          "url": "https://www.dobieinsights.com/",
+          "name": "Dobie Insights & Solutions",
+          "alternateName": "Dobie Insights",
+          "publisher": { "@id": "https://www.dobieinsights.com/#business" }
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://www.dobieinsights.com/#business",
+          "name": "Dobie Insights & Solutions",
+          "url": "https://www.dobieinsights.com/",
+          "logo": "https://www.dobieinsights.com/images/logo.png",
+          "description": "Business analytics consulting with a focus on operations.",
+          "founder": { "@id": "https://www.dobieinsights.com/#jonathon" },
+          "knowsAbout": ["Business analytics", "Operations analytics", "Forecasting", "Spend analysis", "Inventory optimization", "Change management"]
+        },
+        {
+          "@type": "Person",
+          "@id": "https://www.dobieinsights.com/#jonathon",
+          "name": "Jonathon Dobie",
+          "jobTitle": "Business Analytics Consultant",
+          "image": "https://www.dobieinsights.com/images/profile-photo.png",
+          "worksFor": { "@id": "https://www.dobieinsights.com/#business" },
+          "sameAs": ["https://linkedin.com/in/jonathon-dobie"],
+          "alumniOf": [
+            { "@type": "CollegeOrUniversity", "name": "Northwestern University Kellogg School of Management" },
+            { "@type": "CollegeOrUniversity", "name": "Cornell University" },
+            { "@type": "CollegeOrUniversity", "name": "University of Chicago" }
+          ]
+        }
+      ]
+    }
+    </script>
+
     <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
-            line-height: 1.7;
-            color: #1a1a1a;
-            background: #ffffff;
-        }
-
-        /* Header & Navigation */
-        header {
-            background: rgba(255, 255, 255, 0.98);
-            backdrop-filter: blur(10px);
-            box-shadow: 0 1px 3px rgba(0,0,0,0.08);
-            position: sticky;
-            top: 0;
-            z-index: 1000;
-        }
-
-        nav {
-            max-width: 1400px;
-            margin: 0 auto;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 1.2rem 3rem;
-        }
-
-        .logo-image {
-            height: 50px;
-            width: auto;
-        }
-
-        .logo-text {
-            font-size: 1.4rem;
-            font-weight: 600;
-            color: #0066cc;
-            letter-spacing: -0.5px;
-        }
-
-        nav ul {
-            display: flex;
-            list-style: none;
-            gap: 2.5rem;
-        }
-
-        nav a {
-            text-decoration: none;
-            color: #4a4a4a;
-            font-size: 0.95rem;
-            font-weight: 500;
-            transition: color 0.2s;
-            letter-spacing: 0.3px;
-        }
-
-        nav a:hover {
-            color: #0066cc;
-        }
-
-        /* Hero Section */
-        .hero {
-            background: linear-gradient(135deg, rgba(0,102,204,0.9) 0%, rgba(0,73,153,0.9) 100%),
-                        url('images/hero-background.jpg');
-            background-size: cover;
-            background-position: center;
-            color: white;
-            padding: 8rem 3rem;
-            text-align: center;
-            position: relative;
-            overflow: hidden;
-        }
-
-        .hero::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
-            right: 0;
-            bottom: 0;
-            background: radial-gradient(circle at top right, rgba(255,255,255,0.1) 0%, transparent 60%);
-        }
-
-        .hero-content {
-            max-width: 900px;
-            margin: 0 auto;
-            position: relative;
-            z-index: 1;
-        }
-
-        .hero h1 {
-            font-size: 3.5rem;
-            font-weight: 700;
-            margin-bottom: 1.5rem;
-            line-height: 1.2;
-            letter-spacing: -1px;
-        }
-
-        .hero p {
-            font-size: 1.15rem;
-            margin-bottom: 2.5rem;
-            line-height: 1.8;
-            opacity: 0.95;
-            font-weight: 400;
-        }
-
-        .cta-button {
-            display: inline-block;
-            background: white;
-            color: #0066cc;
-            padding: 1rem 2.5rem;
-            text-decoration: none;
-            border-radius: 6px;
-            font-weight: 600;
-            font-size: 1rem;
-            transition: all 0.3s ease;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
-        }
-
-        .cta-button:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
-        }
-
-        /* Stats Banner */
-        .stats-banner {
-            background: #f8f9fb;
-            padding: 3rem 3rem;
-            border-bottom: 1px solid #e8e8e8;
-        }
-
-        .stats-container {
-            max-width: 1400px;
-            margin: 0 auto;
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-            gap: 3rem;
-            text-align: center;
-        }
-
-        .stat {
-            padding: 1rem;
-        }
-
-        .stat-number {
-            font-size: 2.5rem;
-            font-weight: 700;
-            color: #0066cc;
-            margin-bottom: 0.5rem;
-        }
-
-        .stat-label {
-            color: #666;
-            font-size: 0.95rem;
-            line-height: 1.5;
-        }
-
-        /* Sections */
-        section {
-            max-width: 1400px;
-            margin: 0 auto;
-            padding: 6rem 3rem;
-        }
-
-        h2 {
-            font-size: 2.8rem;
-            margin-bottom: 1rem;
-            text-align: center;
-            color: #1a1a1a;
-            font-weight: 700;
-            letter-spacing: -0.5px;
-        }
-
-        .section-subtitle {
-            text-align: center;
-            color: #666;
-            font-size: 1.1rem;
-            margin-bottom: 4rem;
-            max-width: 700px;
-            margin-left: auto;
-            margin-right: auto;
-        }
-
-        /* Services Grid */
-        .services-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-            gap: 2.5rem;
-            margin-top: 4rem;
-        }
-
-        .service-card {
-            background: #ffffff;
-            padding: 3rem 2.5rem;
-            border-radius: 12px;
-            border: 1px solid #e8e8e8;
-            transition: all 0.3s ease;
-        }
-
-        .service-card:hover {
-            transform: translateY(-8px);
-            box-shadow: 0 12px 40px rgba(0,0,0,0.1);
-            border-color: #0066cc;
-        }
-
-        .service-icon {
-            width: 80px;
-            height: 80px;
-            margin-bottom: 1.5rem;
-            object-fit: contain;
-        }
-
-        .service-card h3 {
-            color: #0066cc;
-            margin-bottom: 1rem;
-            font-size: 1.5rem;
-            font-weight: 600;
-        }
-
-        .service-card p {
-            color: #555;
-            line-height: 1.8;
-            font-size: 1rem;
-        }
-
-        .service-highlight {
-            margin-top: 1.5rem;
-            padding-top: 1.5rem;
-            border-top: 1px solid #e8e8e8;
-            font-size: 0.9rem;
-            color: #0066cc;
-            font-weight: 500;
-        }
-
-        /* Case Studies */
-        #impact {
-            background: #f8f9fb;
-        }
-
-        .case-studies {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
-            gap: 3rem;
-            margin-top: 4rem;
-        }
-
-        .case-study {
-            background: white;
-            border-radius: 12px;
-            overflow: hidden;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.06);
-            transition: all 0.3s ease;
-            display: flex;
-            flex-direction: column;
-        }
-
-        .case-study:hover {
-            transform: translateY(-8px);
-            box-shadow: 0 12px 40px rgba(0,0,0,0.12);
-        }
-
-        .case-image {
-            width: 100%;
-            height: 220px;
-            object-fit: cover;
-            display: block;
-        }
-
-        .case-content {
-            padding: 2rem;
-            display: flex;
-            flex-direction: column;
-            flex-grow: 1;
-        }
-
-        .case-tag {
-            display: inline-block;
-            background: #e6f0ff;
-            color: #0066cc;
-            padding: 0.4rem 1rem;
-            border-radius: 20px;
-            font-size: 0.85rem;
-            font-weight: 600;
-            margin-bottom: 1rem;
-        }
-
-        .case-study h3 {
-            color: #1a1a1a;
-            margin-bottom: 1rem;
-            font-size: 1.5rem;
-            font-weight: 600;
-        }
-
-        .case-study p {
-            color: #555;
-            line-height: 1.8;
-            margin-bottom: 1.5rem;
-            flex-grow: 1;
-        }
-
-        .case-result {
-            background: #f8f9fb;
-            padding: 1.2rem;
-            border-radius: 8px;
-            border-left: 3px solid #0066cc;
-        }
-
-        .case-result strong {
-            color: #0066cc;
-            font-weight: 600;
-        }
-
-        /* About Section */
-        .about {
-            background: white;
-        }
-
-        .about-content {
-            max-width: 900px;
-            margin: 0 auto 4rem;
-        }
-
-        .about-intro {
-            text-align: center;
-            font-size: 1.25rem;
-            line-height: 1.9;
-            color: #333;
-            margin-bottom: 3rem;
-            font-weight: 500;
-        }
-
-        .profile-section {
-            display: flex;
-            align-items: flex-start;
-            gap: 3rem;
-            margin-bottom: 3rem;
-            flex-wrap: wrap;
-        }
-
-        .profile-photo {
-            width: 200px;
-            height: 200px;
-            border-radius: 50%;
-            object-fit: cover;
-            border: 4px solid #0066cc;
-            flex-shrink: 0;
-        }
-
-        .bio-text {
-            flex: 1;
-            min-width: 300px;
-        }
-
-        .bio-paragraph {
-            font-size: 1rem;
-            line-height: 1.8;
-            color: #444;
-            margin-bottom: 1.2rem;
-        }
-
-        .bio-paragraph:last-child {
-            margin-bottom: 0;
-        }
-
-        .credentials-bar {
-            display: flex;
-            justify-content: center;
-            gap: 3rem;
-            padding: 2rem 0;
-            margin: 3rem 0;
-            border-top: 1px solid #e8e8e8;
-            border-bottom: 1px solid #e8e8e8;
-            flex-wrap: wrap;
-        }
-
-        .credential-item {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            text-align: center;
-        }
-
-        .credential-item strong {
-            font-size: 1rem;
-            color: #0066cc;
-            font-weight: 600;
-            margin-bottom: 0.3rem;
-        }
-
-        .credential-item span {
-            font-size: 0.9rem;
-            color: #666;
-        }
-
-        .expertise-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 2rem;
-            margin-top: 3rem;
-        }
-
-        .expertise-item {
-            text-align: center;
-            padding: 1.5rem;
-        }
-
-        .expertise-item h4 {
-            color: #0066cc;
-            margin-bottom: 0.8rem;
-            font-size: 1.1rem;
-        }
-
-        .expertise-item ul {
-            list-style: none;
-            color: #666;
-            font-size: 0.95rem;
-            line-height: 1.8;
-        }
-
-        /* Social Links */
-        .social-links {
-            display: flex;
-            justify-content: center;
-            gap: 3rem;
-            margin-top: 4rem;
-            flex-wrap: wrap;
-        }
-
-        .social-card {
-            background: white;
-            border: 2px solid #e8e8e8;
-            border-radius: 12px;
-            padding: 2.5rem 2rem;
-            width: 280px;
-            text-align: center;
-            transition: all 0.3s ease;
-        }
-
-        .social-card:hover {
-            border-color: #0066cc;
-            transform: translateY(-5px);
-            box-shadow: 0 8px 24px rgba(0,0,0,0.08);
-        }
-
-        .social-icon {
-            width: 60px;
-            height: 60px;
-            margin: 0 auto 1.2rem;
-            display: block;
-        }
-
-        .social-card h3 {
-            margin-bottom: 1rem;
-            color: #1a1a1a;
-            font-size: 1.3rem;
-            font-weight: 600;
-        }
-
-        .social-card a {
-            display: inline-block;
-            color: #0066cc;
-            text-decoration: none;
-            font-weight: 500;
-            font-size: 1rem;
-        }
-
-        .social-card a:hover {
-            text-decoration: underline;
-        }
-
-        /* Contact Form */
-        .contact {
-            background: #f8f9fb;
-        }
-
-        form {
-            max-width: 650px;
-            margin: 0 auto;
-            background: white;
-            padding: 3rem;
-            border-radius: 12px;
-            box-shadow: 0 2px 12px rgba(0,0,0,0.06);
-        }
-
-        .form-group {
-            margin-bottom: 1.8rem;
-        }
-
-        label {
-            display: block;
-            margin-bottom: 0.6rem;
-            font-weight: 500;
-            color: #333;
-            font-size: 0.95rem;
-        }
-
-        input, textarea {
-            width: 100%;
-            padding: 0.9rem;
-            border: 2px solid #e8e8e8;
-            border-radius: 8px;
-            font-family: inherit;
-            font-size: 1rem;
-            transition: border-color 0.3s;
-        }
-
-        input:focus, textarea:focus {
-            outline: none;
-            border-color: #0066cc;
-        }
-
-        textarea {
-            min-height: 160px;
-            resize: vertical;
-        }
-
-        button {
-            background: #0066cc;
-            color: white;
-            padding: 1rem 2.5rem;
-            border: none;
-            border-radius: 8px;
-            font-size: 1rem;
-            font-weight: 600;
-            cursor: pointer;
-            transition: all 0.3s;
-            width: 100%;
-        }
-
-        button:hover {
-            background: #004999;
-            transform: translateY(-2px);
-            box-shadow: 0 4px 12px rgba(0,102,204,0.3);
-        }
-
-        /* Footer */
-        footer {
-            background: #1a1a1a;
-            color: #999;
-            text-align: center;
-            padding: 2.5rem;
-            font-size: 0.9rem;
-        }
-
-        /* Drive Section - Redesigned */
-        .drive-section {
-            background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
-            color: white;
-            padding: 6rem 3rem;
-        }
-
-        .drive-content {
-            max-width: 1200px;
-            margin: 0 auto;
-        }
-
-        .drive-section h2 {
-            color: white;
-            font-size: 2.5rem;
-            margin-bottom: 1rem;
-            text-align: center;
-        }
-
-        .drive-intro {
-            text-align: center;
-            font-size: 1.2rem;
-            color: rgba(255,255,255,0.85);
-            margin-bottom: 4rem;
-            font-weight: 400;
-            max-width: 800px;
-            margin-left: auto;
-            margin-right: auto;
-        }
-
-        .client-value-grid {
-            display: grid;
-            grid-template-columns: 1fr;
-            gap: 3rem;
-            margin-bottom: 5rem;
-        }
-
-        .value-card {
-            background: rgba(255,255,255,0.03);
-            border: 1px solid rgba(255,255,255,0.1);
-            border-radius: 12px;
-            padding: 2.5rem;
-            position: relative;
-        }
-
-        .value-card h3 {
-            font-size: 1.5rem;
-            font-weight: 600;
-            color: white;
-            margin-bottom: 1.5rem;
-            line-height: 1.3;
-        }
-
-        .value-story {
-            font-size: 1rem;
-            line-height: 1.8;
-            color: rgba(255,255,255,0.75);
-            margin-bottom: 1.5rem;
-        }
-
-        .value-outcome {
-            font-size: 1rem;
-            line-height: 1.7;
-            color: rgba(255,255,255,0.9);
-            font-weight: 500;
-            padding-left: 1.5rem;
-            border-left: 3px solid #0066cc;
-        }
-
-        .approach-summary {
-            background: rgba(255,255,255,0.05);
-            border: 1px solid rgba(255,255,255,0.1);
-            border-radius: 16px;
-            padding: 3rem;
-        }
-
-        .approach-summary h3 {
-            font-size: 2rem;
-            font-weight: 700;
-            color: white;
-            margin-bottom: 2rem;
-            text-align: center;
-        }
-
-        .approach-points {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 2rem;
-        }
-
-        .approach-point {
-            display: flex;
-            flex-direction: column;
-            gap: 0.5rem;
-        }
-
-        .approach-point strong {
-            font-size: 1.1rem;
-            color: white;
-            font-weight: 600;
-        }
-
-        .approach-point span {
-            font-size: 0.95rem;
-            color: rgba(255,255,255,0.7);
-            line-height: 1.6;
-        }
-
-        /* Mobile Responsive */
-        @media (max-width: 768px) {
-            .hero h1 {
-                font-size: 2.2rem;
-            }
-
-            .hero {
-                padding: 5rem 2rem;
-            }
-
-            nav {
-                padding: 1rem 1.5rem;
-            }
-
-            nav ul {
-                gap: 1.5rem;
-                font-size: 0.85rem;
-            }
-
-            section {
-                padding: 4rem 2rem;
-            }
-
-            h2 {
-                font-size: 2rem;
-            }
-
-            .stats-container {
-                grid-template-columns: 1fr;
-                gap: 2rem;
-            }
-
-            .profile-section {
-                flex-direction: column;
-            }
-
-            .differentiators-grid {
-                grid-template-columns: 1fr;
-                gap: 24px;
-            }
-
-            .differentiator-card {
-                padding: 28px 24px;
-            }
-
-            .approach-principles {
-                padding: 40px 28px;
-            }
-
-            .principles-grid {
-                grid-template-columns: 1fr;
-                gap: 28px;
-            }
-
-            .client-value-grid {
-                gap: 2rem;
-            }
-
-            .value-card {
-                padding: 2rem;
-            }
-
-            .approach-summary {
-                padding: 2rem;
-            }
-
-            .approach-points {
-                grid-template-columns: 1fr;
-            }
-        }
-
-        @media (min-width: 1200px) {
-            .differentiators-grid {
-                grid-template-columns: repeat(3, 1fr);
-            }
-        }
+        :root {
+            --ink: #14213a;
+            --text: #3b4659;
+            --blue: #0066cc;
+            --blue-dark: #004f9e;
+            --tint: #f3f6fa;
+            --line: #d9e0ea;
+            --serif: Charter, "Bitstream Charter", "Iowan Old Style", Georgia, serif;
+            --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+        body { font: 1.0625rem/1.65 var(--sans); color: var(--text); background: #fff; }
+        img { max-width: 100%; }
+        a { color: var(--blue); }
+        a:hover { color: var(--blue-dark); }
+        :focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
+        h1, h2, h3 { color: var(--ink); line-height: 1.2; text-wrap: balance; }
+        h1, h2 { font-family: var(--serif); font-weight: 700; letter-spacing: -0.01em; }
+        h1 { font-size: clamp(2.2rem, 5vw, 3.5rem); line-height: 1.1; }
+        h2 { font-size: clamp(1.75rem, 3.4vw, 2.4rem); }
+        h3 { font-size: 1.2rem; }
+
+        .wrap { width: min(1120px, 100% - 3rem); margin-inline: auto; }
+        .band { padding: 5.5rem 0; }
+        .tint { background: var(--tint); }
+        .lead { max-width: 42rem; margin-top: 1rem; font-size: 1.125rem; }
+
+        .button {
+            display: inline-block; padding: 0.85rem 1.6rem; border: 0; border-radius: 6px;
+            background: var(--blue); color: #fff; font: 600 1rem/1.4 var(--sans);
+            text-decoration: none; cursor: pointer; transition: background 0.15s;
+        }
+        .button:hover { background: var(--blue-dark); color: #fff; }
+
+        /* Header */
+        header { position: sticky; top: 0; z-index: 10; background: #fff; border-bottom: 1px solid var(--line); }
+        nav { display: flex; align-items: center; gap: 0.5rem 2rem; padding: 0.8rem 0; }
+        .brand { display: flex; align-items: center; gap: 0.7rem; margin-right: auto; color: var(--ink); font-weight: 700; font-size: 1.15rem; text-decoration: none; }
+        .brand img { width: 48px; height: 48px; }
+        .links { display: flex; gap: 1.8rem; list-style: none; }
+        .links a { display: block; padding: 0.4rem 0; color: var(--ink); font-size: 0.975rem; font-weight: 500; text-decoration: none; }
+        .links a:hover { color: var(--blue); }
+        nav .button { padding: 0.6rem 1.1rem; font-size: 0.95rem; }
+
+        /* Hero */
+        .hero { padding: 5.5rem 0; }
+        .hero .wrap { display: grid; grid-template-columns: minmax(0, 1fr) 270px; gap: 4.5rem; align-items: center; }
+        .audience { margin-bottom: 1.1rem; color: var(--blue); font-weight: 600; }
+        .hero .lead { font-size: 1.2rem; }
+        .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.8rem; margin-top: 2.2rem; }
+        .person { border-left: 1px solid var(--line); padding-left: 2.2rem; }
+        .person img { display: block; width: 150px; height: 150px; margin-bottom: 1.2rem; border-radius: 50%; object-fit: cover; }
+        .person strong { display: block; color: var(--ink); font-size: 1.1rem; }
+        .person ul { margin-top: 0.8rem; list-style: none; font-size: 0.95rem; }
+        .person li + li { margin-top: 0.35rem; }
+
+        /* Results at a glance */
+        .experience { padding-top: 2.4rem; color: #fff; font-size: 1.15rem; line-height: 1.5; text-wrap: balance; }
+        .stats { background: var(--ink); color: #c9d4e6; }
+        .stats dl { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem 2.5rem; padding: 1.8rem 0 2.6rem; }
+        .stats div { display: flex; flex-direction: column-reverse; justify-content: flex-end; }
+        .stats dd { color: #fff; font: 700 2.2rem/1.2 var(--serif); }
+        .stats dt { margin-top: 0.3rem; font-size: 0.95rem; line-height: 1.45; }
+
+        /* Services */
+        .services { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3rem; margin-top: 3rem; }
+        .services article { border-top: 3px solid var(--blue); padding-top: 1.4rem; }
+        .services p { margin-top: 0.8rem; }
+        .services ul { margin: 1rem 0 0 1.1rem; font-size: 1rem; }
+        .services li + li { margin-top: 0.35rem; }
+
+        /* Case studies */
+        .cases { margin-top: 2.5rem; }
+        .case { display: grid; grid-template-columns: 210px minmax(0, 1fr); gap: 1rem 3rem; padding: 2.2rem 0; border-top: 1px solid var(--line); }
+        .figure { color: var(--blue); font: 700 2.6rem/1.1 var(--serif); }
+        .figure small { display: block; margin-top: 0.4rem; color: var(--text); font: 400 0.95rem/1.4 var(--sans); }
+        .case p { max-width: 44rem; margin-top: 0.7rem; }
+        .result { color: var(--ink); font-weight: 600; }
+        .more { padding-top: 2.2rem; border-top: 1px solid var(--line); }
+        .more ul { max-width: 50rem; margin: 0.9rem 0 0 1.1rem; }
+        .more li + li { margin-top: 0.6rem; }
+        .prompt { margin-top: 2.5rem; }
+
+        /* Process */
+        .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3rem; margin-top: 3rem; list-style: none; counter-reset: step; }
+        .steps li { counter-increment: step; }
+        .steps li::before { content: counter(step); display: block; margin-bottom: 0.5rem; color: var(--blue); font: 700 1.8rem/1 var(--serif); }
+        .steps p { margin-top: 0.6rem; }
+
+        /* About */
+        .about { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem 4.5rem; }
+        .about p + p { margin-top: 1.1rem; }
+        .about dl { margin-top: 1.6rem; }
+        .about dt { color: var(--ink); font-weight: 600; }
+        .about dd + dt { margin-top: 0.8rem; }
+
+        /* Contact */
+        .contact { display: grid; grid-template-columns: 1fr 1.15fr; gap: 3rem 4.5rem; }
+        .contact .lead + p { margin-top: 1.4rem; }
+        form { padding: 2.2rem; border: 1px solid var(--line); border-radius: 10px; background: #fff; }
+        .field { margin-bottom: 1.3rem; }
+        label { display: block; margin-bottom: 0.4rem; color: var(--ink); font-weight: 600; font-size: 0.975rem; }
+        label span { color: var(--text); font-weight: 400; }
+        input, textarea { width: 100%; padding: 0.75rem 0.85rem; border: 1px solid #8390a5; border-radius: 6px; color: var(--ink); font: 1rem/1.5 var(--sans); }
+        textarea { min-height: 140px; resize: vertical; }
+        form .button { width: 100%; }
+        form .button:disabled { opacity: 0.6; cursor: default; }
+        .trap { position: absolute; left: -9999px; }
+        #form-status:not(:empty) { margin-top: 1rem; color: var(--ink); font-weight: 600; }
+
+        footer { padding: 2rem 0; border-top: 1px solid var(--line); font-size: 0.95rem; }
+        footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem 2rem; }
+
+        @media (max-width: 860px) {
+            html { scroll-padding-top: 1rem; }
+            header { position: static; }
+            nav { flex-wrap: wrap; }
+            .brand { flex: 1; font-size: 1rem; line-height: 1.25; }
+            .links { order: 3; width: 100%; justify-content: space-between; gap: 1rem; }
+            .band { padding: 3.75rem 0; }
+            .hero { padding: 3rem 0 3.5rem; }
+            .hero .wrap, .services, .steps, .about, .contact { grid-template-columns: minmax(0, 1fr); }
+            .hero .wrap { gap: 2.8rem; }
+            .services, .steps { gap: 2.2rem; }
+            .person { padding: 1.8rem 0 0; border-left: 0; border-top: 1px solid var(--line); }
+            .person img { width: 96px; height: 96px; }
+            .stats dl { grid-template-columns: 1fr 1fr; gap: 1.8rem 1.5rem; }
+            .stats dd { font-size: 1.8rem; }
+            .case { grid-template-columns: minmax(0, 1fr); }
+            form { padding: 1.4rem; }
+        }
+        @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
     </style>
 </head>
 <body>
-    <!-- Header -->
     <header>
-        <nav>
-            <img src="images/logo.png" alt="Dobie Insights & Solutions" class="logo-image" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
-            <div class="logo-text" style="display:none;">Dobie Insights & Solutions</div>
-            
-            <ul>
-                <li><a href="#home">Home</a></li>
+        <nav class="wrap" aria-label="Main">
+            <a class="brand" href="#top">
+                <img src="images/logo-mark.png" alt="" width="48" height="48">
+                Dobie Insights &amp; Solutions
+            </a>
+            <ul class="links">
                 <li><a href="#services">Services</a></li>
-                <li><a href="#impact">Impact</a></li>
-                <li><a href="#drive">Drive</a></li>
+                <li><a href="#results">Results</a></li>
+                <li><a href="#process">Process</a></li>
                 <li><a href="#about">About</a></li>
-                <li><a href="#contact">Contact</a></li>
             </ul>
+            <a class="button" href="#contact">Get in touch</a>
         </nav>
     </header>
 
-    <!-- Hero Section -->
-    <section class="hero" id="home">
-        <div class="hero-content">
-            <h1>From Insights to Impact</h1>
-            <p>Transforming complex data into strategies that drive measurable results. I partner with companies to unlock measurable value through data-driven insights by translating operational and financial analytics into actionable strategies that drive profitability, optimize performance, and accelerate growth.</p>
-            <a href="#contact" class="cta-button">Let's Talk</a>
-        </div>
-    </section>
-
-    <!-- Stats Banner -->
-    <div class="stats-banner">
-        <div class="stats-container">
-            <div class="stat">
-                <div class="stat-number">7+</div>
-                <div class="stat-label">Years Driving Strategic Outcomes</div>
-            </div>
-            <div class="stat">
-                <div class="stat-number">$14M+</div>
-                <div class="stat-label">In Documented Client Savings</div>
-            </div>
-            <div class="stat">
-                <div class="stat-number">50%</div>
-                <div class="stat-label">Average Efficiency Improvement</div>
-            </div>
-            <div class="stat">
-                <div class="stat-number">650+</div>
-                <div class="stat-label">Individuals led through enterprise automation and digital transformation</div>
-            </div>
-        </div>
-    </div>
-
-    <!-- Services Section -->
-    <section id="services">
-        <h2>What I Do</h2>
-        <p class="section-subtitle">Delivering measurable value through analytics, operational improvement, and strategic execution</p>
-        <div class="services-grid">
-            <div class="service-card">
-                <img src="images/analytics-icon.png" alt="Analytics" class="service-icon" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%2280%22 height=%2280%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%230066cc%22 stroke-width=%222%22%3E%3Cline x1=%2218%22 y1=%2220%22 x2=%2218%22 y2=%2210%22%3E%3C/line%3E%3Cline x1=%2212%22 y1=%2220%22 x2=%2212%22 y2=%224%22%3E%3C/line%3E%3Cline x1=%226%22 y1=%2220%22 x2=%226%22 y2=%2214%22%3E%3C/line%3E%3C/svg%3E';">
-                <h3>Performance Analytics & Insights</h3>
-                <p>Transform financial and operational data into actionable insights that improve profitability and drive growth. From performance dashboards to predictive modeling, I build analytics solutions that inform strategic decisions.</p>
-                <div class="service-highlight">Recent: Increased publishing velocity 50% through data-driven workflow optimization</div>
-            </div>
-            <div class="service-card">
-                <img src="images/product-icon.png" alt="Product Development" class="service-icon" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%2280%22 height=%2280%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%230066cc%22 stroke-width=%222%22%3E%3Crect x=%223%22 y=%223%22 width=%2218%22 height=%2218%22 rx=%222%22/%3E%3Cpath d=%22M9 3v18%22/%3E%3Cpath d=%22M15 3v18%22/%3E%3Cpath d=%22M3 9h18%22/%3E%3Cpath d=%22M3 15h18%22/%3E%3C/svg%3E';">
-                <h3>Operational Optimization & Simplification</h3>
-                <p>Streamline processes and systems to reduce costs, improve margins, and enable scalable growth. I design and implement solutions that drive efficiency across revenue operations, fulfillment, and working capital management.</p>
-                <div class="service-highlight">Recent: Cut training time 75% through intuitive process redesign and automation</div>
-            </div>
-            <div class="service-card">
-                <img src="images/implementation-icon.png" alt="Implementation" class="service-icon" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%2280%22 height=%2280%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%230066cc%22 stroke-width=%222%22%3E%3Cpolyline points=%2222 12 18 12 15 21 9 3 6 12 2 12%22%3E%3C/polyline%3E%3C/svg%3E';">
-                <h3>Business Transformation & Execution</h3>
-                <p>Lead complex organizational change from strategy through implementation. I partner with leadership teams to align stakeholders, manage adoption, lead change management, and deliver sustainable results that maximize enterprise value.</p>
-                <div class="service-highlight">Recent: Led 650+ employees through automated system transformation, delivering multimillion-dollar savings</div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Impact Section -->
-    <section id="impact">
-        <h2>Proven Results</h2>
-        <p class="section-subtitle">Real projects that delivered measurable business impact</p>
-        <div class="case-studies">
-            <div class="case-study">
-                <img src="images/case-ecommerce.jpg" alt="E-commerce platform" class="case-image" onerror="this.style.display='none';">
-                <div class="case-content">
-                    <span class="case-tag">E-commerce</span>
-                    <h3>Publishing Platform Transformation</h3>
-                    <p>Executed a two-year roadmap spanning content management, data warehousing, and website infrastructure for a catalog of 800k+ products.</p>
-                    <div class="case-result">
-                        <strong>Impact:</strong> 50% increase in publishing velocity, 2% lift in add-to-order rates, 1.8-click reduction per successful search
+    <main id="top">
+        <section class="hero">
+            <div class="wrap">
+                <div>
+                    <p class="audience">Business analytics consulting, with a focus on operations</p>
+                    <h1>Turn your business data into lower costs and better decisions</h1>
+                    <p class="lead">I analyze your financial and operational data to find where money and time are being lost. Then I work with your team to put the fix in place.</p>
+                    <div class="actions">
+                        <a class="button" href="#contact">Tell me about your project</a>
+                        <a href="#results">See past results</a>
                     </div>
                 </div>
+                <aside class="person" aria-label="Your consultant">
+                    <img src="images/profile-photo.png" alt="Jonathon Dobie" width="150" height="150">
+                    <strong>Jonathon Dobie</strong>
+                    You work directly with me.
+                    <ul>
+                        <li>MBA, Northwestern Kellogg</li>
+                        <li>MS Business Analytics, Cornell</li>
+                        <li>8+ years in procurement, operations and product</li>
+                    </ul>
+                </aside>
             </div>
-            <div class="case-study">
-                <img src="images/case-operations.jpg" alt="Warehouse operations" class="case-image" onerror="this.style.display='none';">
-                <div class="case-content">
-                    <span class="case-tag">Operations</span>
-                    <h3>Inventory Optimization Model</h3>
-                    <p>Built five-year growth forecasting models to optimize warehouse space utilization and strategic item placement across distribution centers.</p>
-                    <div class="case-result">
-                        <strong>Impact:</strong> Avoided $800K in planned capital expenditures while maintaining service levels
+        </section>
+
+        <section class="stats" aria-label="Experience and results at a glance">
+            <p class="wrap experience">I've worked with multiple Fortune 100 companies and top industrial companies across retail, e-commerce, utilities and manufacturing.</p>
+            <dl class="wrap">
+                <div><dt>saved on $80M of indirect spend</dt><dd>$14M</dd></div>
+                <div><dt>in planned warehouse spending avoided</dt><dd>$800K</dd></div>
+                <div><dt>cut in non-attributable customer credit rates</dt><dd>50%</dd></div>
+                <div><dt>people moved to automated fulfillment</dt><dd>650+</dd></div>
+            </dl>
+        </section>
+
+        <section class="band" id="services">
+            <div class="wrap">
+                <h2>How I can help</h2>
+                <p class="lead">I start with your data, whatever your industry.</p>
+                <div class="services">
+                    <article>
+                        <h3>You can't see what is driving cost or margin</h3>
+                        <p><strong>Business analytics.</strong> I turn financial and operational data into answers your leadership team can act on.</p>
+                        <ul>
+                            <li>Performance dashboards and KPIs</li>
+                            <li>Forecasting and predictive models</li>
+                            <li>Root-cause analysis in SQL and Python</li>
+                        </ul>
+                    </article>
+                    <article>
+                        <h3>Your processes cost too much or take too long</h3>
+                        <p><strong>Operations analytics.</strong> I use your data to find the waste, then design and roll out new workflows and software that make the work more efficient.</p>
+                        <ul>
+                            <li>Spend analysis and strategic sourcing</li>
+                            <li>Inventory and warehouse space planning</li>
+                            <li>Process redesign and automation</li>
+                        </ul>
+                    </article>
+                    <article>
+                        <h3>A new system is going in and people need to use it</h3>
+                        <p><strong>Change management and implementation.</strong> I lead the rollout from requirements through training and adoption.</p>
+                        <ul>
+                            <li>Requirements and stakeholder alignment</li>
+                            <li>Software and automation rollouts</li>
+                            <li>Training and adoption tracking</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="band tint" id="results">
+            <div class="wrap">
+                <h2>Results from past projects</h2>
+                <div class="cases">
+                    <article class="case">
+                        <p class="figure">$14M<small>saved</small></p>
+                        <div>
+                            <h3>Strategic sourcing for $80M of indirect spend</h3>
+                            <p>I designed and ran the sourcing strategy, using spend analysis to build a roadmap for each purchasing category.</p>
+                            <p class="result">Savings of $14M, with better vendor management and contract compliance.</p>
+                        </div>
+                    </article>
+                    <article class="case">
+                        <p class="figure">$800K<small>capital spending avoided</small></p>
+                        <div>
+                            <h3>Inventory optimization across distribution centers</h3>
+                            <p>I built five-year growth forecasts to decide how warehouse space should be used and where items should be stored.</p>
+                            <p class="result">$800K of planned capital spending was no longer needed, and service levels held.</p>
+                        </div>
+                    </article>
+                    <article class="case">
+                        <p class="figure">50%<small>lower credit rates</small></p>
+                        <div>
+                            <h3>Finding the root causes of customer credits</h3>
+                            <p>I analyzed 12 months of sales data in SQL and Python to see why credits were being issued, then changed processes in five departments.</p>
+                            <p class="result">Non-attributable credit rates fell by 50%.</p>
+                        </div>
+                    </article>
+                    <article class="case">
+                        <p class="figure">50%<small>faster publishing</small></p>
+                        <div>
+                            <h3>E-commerce platform for a catalog of 800k+ products</h3>
+                            <p>I delivered a two-year roadmap covering content management, data warehousing and website infrastructure.</p>
+                            <p class="result">Publishing velocity rose 50%, and shoppers needed 1.8 fewer clicks per successful search.</p>
+                        </div>
+                    </article>
+                    <article class="case">
+                        <p class="figure">650+<small>people transitioned</small></p>
+                        <div>
+                            <h3>Moving a workforce to automated fulfillment</h3>
+                            <p>I led the change from the existing process to an automated system. We judged it on adoption, productivity and realized savings.</p>
+                            <p class="result">Multimillion-dollar savings.</p>
+                        </div>
+                    </article>
+                </div>
+                <div class="more">
+                    <h3>Other projects</h3>
+                    <ul>
+                        <li><strong>Website testing:</strong> improved search routing using customer order history, with A/B tests showing a 2% lift in add-to-order rate.</li>
+                        <li><strong>Procurement software:</strong> ran an enterprise platform rollout from requirements to training, reaching 95%+ adoption among 35 users.</li>
+                    </ul>
+                </div>
+                <p class="prompt"><a class="button" href="#contact">Discuss a similar project</a></p>
+            </div>
+        </section>
+
+        <section class="band" id="process">
+            <div class="wrap">
+                <h2>What working together looks like</h2>
+                <ol class="steps">
+                    <li>
+                        <h3>Diagnose</h3>
+                        <p>I listen to your team and study your data before I recommend anything.</p>
+                    </li>
+                    <li>
+                        <h3>Prioritize</h3>
+                        <p>We agree on the few changes worth the most, and on how we will measure them.</p>
+                    </li>
+                    <li>
+                        <h3>Implement</h3>
+                        <p>I stay to help your team make the changes, while the business keeps running.</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <section class="band tint" id="about">
+            <div class="wrap about">
+                <div>
+                    <h2>About Jonathon Dobie</h2>
+                    <dl>
+                        <dt>MBA</dt><dd>Northwestern University, Kellogg School of Management</dd>
+                        <dt>MS Business Analytics</dt><dd>Cornell University</dd>
+                        <dt>BA Public Policy</dt><dd>University of Chicago</dd>
+                    </dl>
+                </div>
+                <div>
+                    <p>Over 8+ years I have worked in procurement consulting, e-commerce operations and product management, and led teams of 40+. My work has covered retail, e-commerce, utilities and manufacturing. That range helps when a problem crosses departments.</p>
+                    <p>I grew up in a small Michigan town where opportunities were earned through work. I was a two-sport athlete at UChicago, then completed graduate degrees at Cornell and Northwestern while working full-time.</p>
+                    <p>I bring the same approach to client work: nothing is owed, everything is earned.</p>
+                    <p><a href="https://linkedin.com/in/jonathon-dobie" target="_blank" rel="noopener">See my full background on LinkedIn</a></p>
+                </div>
+            </div>
+        </section>
+
+        <section class="band" id="contact">
+            <div class="wrap contact">
+                <div>
+                    <h2>Tell me what you're trying to fix</h2>
+                    <p class="lead">A few sentences is enough. Your message comes straight to me, and I'll reply by email.</p>
+                    <p>Prefer LinkedIn? <a href="https://linkedin.com/in/jonathon-dobie" target="_blank" rel="noopener">Message me there</a>.</p>
+                </div>
+                <form id="contact-form" action="https://formspree.io/f/xzddblro" method="POST">
+                    <input type="hidden" name="_subject" value="New inquiry from dobieinsights.com">
+                    <div class="trap" aria-hidden="true"><input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></div>
+                    <div class="field">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" autocomplete="name" required>
                     </div>
-                </div>
-            </div>
-            <div class="case-study">
-                <img src="images/case-procurement.jpg" alt="Procurement strategy" class="case-image" onerror="this.style.display='none';">
-                <div class="case-content">
-                    <span class="case-tag">Procurement</span>
-                    <h3>Strategic Sourcing Initiative</h3>
-                    <p>Designed and executed data-driven sourcing strategy for $80M in indirect spend, creating category management roadmaps informed by analytical insights.</p>
-                    <div class="case-result">
-                        <strong>Impact:</strong> Delivered $14M in measurable savings with improved vendor management and contract compliance
+                    <div class="field">
+                        <label for="email">Work email</label>
+                        <input type="email" id="email" name="email" autocomplete="email" required>
                     </div>
-                </div>
-            </div>
-            <div class="case-study">
-                <img src="images/case-technology.jpg" alt="Technology platform" class="case-image" onerror="this.style.display='none';">
-                <div class="case-content">
-                    <span class="case-tag">Technology</span>
-                    <h3>SaaS Platform Implementation</h3>
-                    <p>Owned end-to-end deployment of enterprise procurement platform, translating stakeholder needs into functional requirements and driving user adoption.</p>
-                    <div class="case-result">
-                        <strong>Impact:</strong> Successfully onboarded 35 users with 95%+ adoption rate through targeted training
+                    <div class="field">
+                        <label for="company">Company <span>(optional)</span></label>
+                        <input type="text" id="company" name="company" autocomplete="organization">
                     </div>
-                </div>
-            </div>
-            <div class="case-study">
-                <img src="images/case-quality.jpg" alt="Quality improvement" class="case-image" onerror="this.style.display='none';">
-                <div class="case-content">
-                    <span class="case-tag">Quality</span>
-                    <h3>Credit Rate Reduction Program</h3>
-                    <p>Analyzed 12 months of sales data using SQL and Python to identify root causes of customer credits, then implemented process improvements across five departments.</p>
-                    <div class="case-result">
-                        <strong>Impact:</strong> Reduced non-attributable credit rates by 50% through data-driven process changes
+                    <div class="field">
+                        <label for="message">What would you like to improve?</label>
+                        <textarea id="message" name="message" required></textarea>
                     </div>
-                </div>
+                    <button class="button" type="submit">Send message</button>
+                    <p id="form-status" role="status"></p>
+                </form>
             </div>
-            <div class="case-study">
-                <img src="images/case-ux.jpg" alt="User experience optimization" class="case-image" onerror="this.style.display='none';">
-                <div class="case-content">
-                    <span class="case-tag">User Experience</span>
-                    <h3>A/B Testing & Page Optimization</h3>
-                    <p>Refined website routing logic based on customer search and order history patterns, validated improvements through rigorous A/B testing methodology.</p>
-                    <div class="case-result">
-                        <strong>Impact:</strong> 2% increase in add-to-order conversion with measurably improved user experience
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+        </section>
+    </main>
 
-    <!-- Why Partner With Me Section -->
-    <section class="drive-section" id="drive">
-        <div class="drive-content">
-            <h2>Why Partner With Me</h2>
-            <p class="drive-intro">Most consultants deliver recommendations. I partner through execution to ensure you actually see results.</p>
-            
-            <div class="client-value-grid">
-                <div class="value-card">
-                    <h3>I own outcomes, not just deliverables</h3>
-                    <p class="value-story">When I led the 650-person transition to automated fulfillment, success wasn't measured by the quality of my process documentation,it was measured by adoption rates, productivity metrics, and realized savings.</p>
-                    <p class="value-outcome">You don't get a consultant who drops off a deck and moves on. You get a partner who's accountable for results and stays engaged until we achieve them.</p>
-                </div>
-
-                <div class="value-card">
-                    <h3>I work at the pace your business demands</h3>
-                    <p class="value-story">I've simultaneously managed product roadmaps affecting 800k SKUs, led cross-functional teams of 40+, and delivered against quarterly board commitments while improving operational output. I understand that you can't pause operations to implement strategy.</p>
-                    <p class="value-outcome">You get someone who integrates into your rhythm, works in parallel with ongoing operations, and delivers without disrupting the business.</p>
-                </div>
-
-                <div class="value-card">
-                    <h3>I adapt solutions to your reality, not the other way around</h3>
-                    <p class="value-story">I've worked across procurement, e-commerce, operations, and product development. Each required learning new systems, stakeholder dynamics, and constraints. The $14M in savings came from tailored approaches, not template frameworks.</p>
-                    <p class="value-outcome">You get custom solutions built for your specific context, not a one-size-fits-all methodology forced onto your unique challenges.</p>
-                </div>
-            </div>
-
-            <div class="approach-summary">
-                <h3>How We'll Work Together</h3>
-                <div class="approach-points">
-                    <div class="approach-point">
-                        <strong>Diagnose before prescribing</strong>
-                        <span>Deep listening at all levels of the organization and data analysis come before any recommendations</span>
-                    </div>
-                    <div class="approach-point">
-                        <strong>Focus on what will stick</strong>
-                        <span>Our engagement will prioritize high-impact initiatives but not ignore the long tail that are typically missed in strategy work. Our solution has to have buy in and easy implementation for the whole organization to work</span>
-                    </div>
-                    <div class="approach-point">
-                        <strong>Stay through implementation</strong>
-                        <span>Partnership doesn't end at strategy. I help you execute and adapt, the best strategy is meaningless unless it is seen through</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- About Section -->
-    <section class="about" id="about">
-        <h2>About</h2>
-        
-        <div class="about-content">
-            <div class="profile-section">
-                <img src="images/profile-photo.png" alt="Jonathon Dobie" class="profile-photo" onerror="this.style.display='none';">
-                <div class="bio-text">
-                    <p class="bio-paragraph">I'm Jonathon. Competing as a two-sport athlete at UChicago, earning graduate degrees from Cornell and Northwestern while working full-time, and building a career on delivering results under pressure has given me a robust set of skills that help solve the root cause of all sorts of business problems while working with teams in highly productive manners.</p>
-                    <p class="bio-paragraph">Over 7 years, I've moved from procurement consulting to e-commerce operations to product management, leading teams of 40+, managing transformations affecting 650+ people, and driving $14M+ in measurable value. Each role required rapid learning and adaptation to new industries, systems, and stakeholder dynamics and I leverage that skillset to quickly onboard with new teams, new problems, and get right to work.</p>
-                    <p class="bio-paragraph">I approach every engagement with the same mindset, business problems might share themes, but each situation is distinctly unique. Standard frameworks provide standard results, and with me each opportunity is treated as the priority, not another chance to run the same playbook again. Your success is my success.</p>
-                </div>
-            </div>
-
-            <div class="credentials-bar">
-                <div class="credential-item">
-                    <strong>MBA</strong>
-                    <span>Northwestern Kellogg</span>
-                </div>
-                <div class="credential-item">
-                    <strong>MS Business Analytics</strong>
-                    <span>Cornell University</span>
-                </div>
-                <div class="credential-item">
-                    <strong>BA Public Policy</strong>
-                    <span>University of Chicago</span>
-                </div>
-            </div>
-        </div>
-
-        <div class="expertise-grid">
-            <div class="expertise-item">
-                <h4>Analytics & Insights</h4>
-                <ul>
-                    <li>Financial & Operational Analytics</li>
-                    <li>Advanced Data Visualization</li>
-                    <li>Predictive Modeling & ML</li>
-                    <li>Performance Metrics & KPIs</li>
-                </ul>
-            </div>
-            <div class="expertise-item">
-                <h4>Operational Excellence</h4>
-                <ul>
-                    <li>Process Optimization</li>
-                    <li>Cost & Margin Improvement</li>
-                    <li>Revenue Operations</li>
-                    <li>Working Capital Management</li>
-                </ul>
-            </div>
-            <div class="expertise-item">
-                <h4>Strategic Execution</h4>
-                <ul>
-                    <li>Business Transformation</li>
-                    <li>Cross-Functional Leadership</li>
-                    <li>Change Management</li>
-                    <li>Growth Strategy & Planning</li>
-                </ul>
-            </div>
-        </div>
-
-        <!-- Social Links -->
-        <div class="social-links">
-            <div class="social-card">
-                <img src="images/linkedin-icon.png" alt="LinkedIn" class="social-icon" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%2260%22 height=%2260%22 viewBox=%220 0 24 24%22 fill=%22%230066cc%22%3E%3Cpath d=%22M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z%22/%3E%3C/svg%3E';">
-                <h3>LinkedIn</h3>
-                <a href="https://linkedin.com/in/jonathon-dobie" target="_blank">Connect With Me</a>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section class="contact" id="contact">
-        <div class="contact-content">
-            <h2>Let's Work Together</h2>
-            <p class="section-subtitle">Ready to turn insights into results? Get in touch.</p>
-            <form action="https://formspree.io/f/xzddblro" method="POST">
-                <div class="form-group">
-                    <label for="name">Name *</label>
-                    <input type="text" id="name" name="name" required>
-                </div>
-                <div class="form-group">
-                    <label for="email">Email *</label>
-                    <input type="email" id="email" name="email" required>
-                </div>
-                <div class="form-group">
-                    <label for="company">Company</label>
-                    <input type="text" id="company" name="company">
-                </div>
-                <div class="form-group">
-                    <label for="message">Tell me about your project *</label>
-                    <textarea id="message" name="message" required></textarea>
-                </div>
-                <button type="submit">Send Message</button>
-            </form>
-        </div>
-    </section>
-
-    <!-- Footer -->
     <footer>
+        <div class="wrap">
+            <p>&copy; 2026 Dobie Insights &amp; Solutions</p>
+            <p><a href="https://linkedin.com/in/jonathon-dobie" target="_blank" rel="noopener">LinkedIn</a></p>
+        </div>
     </footer>
+
+    <script>
+        // Sends the form without leaving the page. If scripts are off, the form still posts normally.
+        const form = document.getElementById('contact-form');
+        form.addEventListener('submit', async (event) => {
+            event.preventDefault();
+            const status = document.getElementById('form-status');
+            const button = form.querySelector('button');
+            button.disabled = true;
+            status.textContent = 'Sending…';
+            try {
+                const response = await fetch(form.action, {
+                    method: 'POST',
+                    body: new FormData(form),
+                    headers: { Accept: 'application/json' }
+                });
+                if (!response.ok) throw new Error(response.status);
+                form.reset();
+                status.textContent = 'Thank you. Your message was sent, and I will reply by email.';
+            } catch {
+                status.textContent = 'Your message was not sent. Please try again, or message me on LinkedIn.';
+            }
+            button.disabled = false;
+        });
+    </script>
 </body>
 </html>
